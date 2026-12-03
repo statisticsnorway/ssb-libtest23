@@ -1,7 +1,7 @@
 # SSB Libtest23
 
 [![PyPI](https://img.shields.io/pypi/v/ssb-libtest23.svg)][pypi status]
-[![Status](https://img.shields.io/pypi/status/ssb-libtest23.svg)][pypi status]
+[![Status](https://img.shields.io/badge/status-deprecated-red)][pypi status]
 [![Python Version](https://img.shields.io/pypi/pyversions/ssb-libtest23)][pypi status]
 [![License](https://img.shields.io/pypi/l/ssb-libtest23)][license]
 
@@ -23,6 +23,9 @@
 [pre-commit]: https://github.com/pre-commit/pre-commit
 [black]: https://github.com/psf/black
 [poetry]: https://python-poetry.org/
+
+> [!WARNING]
+> This project is deprecated and no longer maintained.
 
 ## Features
 

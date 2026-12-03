@@ -51,7 +51,7 @@ dev = [
 ]
 
 [tool.poetry]
-classifiers = ["Development Status :: 4 - Beta"]
+classifiers = ["Development Status :: 7 - Inactive"]
 requires-poetry = ">=2.3"
 
 [tool.poetry.requires-plugins]
